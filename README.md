@@ -1,43 +1,25 @@
-# Gym Management System
+# Gym Management System — Flutter
 
-A gym management application built with Flutter and a C++ REST backend.
+A Flutter mobile starter app with a Premium Fitness visual direction.
 
-## Tech stack
-- Flutter / Dart mobile application
-- C++17 REST API
-- cpp-httplib HTTP server
-- nlohmann/json
-- CMake
+## Run
+1. Install Flutter stable and Android Studio.
+2. Extract this folder.
+3. Open a terminal in this folder and run:
+   `flutter create .`
+   `flutter pub get`
+   `flutter run`
 
-## Project structure
-- `lib/` — Flutter application source
-- `android/` — Android platform project
-- `backend/` — C++ REST API and JSON storage
-- `assets/` — application images and other assets
-- `test/` — Flutter tests
+Build Android APK:
+`flutter build apk --release`
 
-## Flutter setup
-Install Flutter stable and Android Studio / Android SDK. From the project root:
+iOS builds require macOS and Xcode.
 
-```bash
-flutter pub get
-flutter run
-```
+## Current features
+- Home dashboard and membership summary
+- Group class schedule
+- Membership and sample payment history
+- Profile
+- Bottom navigation
 
-Build a release APK:
-
-```bash
-flutter build apk --release
-```
-
-The APK is generated at `build/app/outputs/flutter-apk/app-release.apk`.
-
-## C++ backend
-The backend is in `backend/` and uses CMake. Open that folder as a CMake project in Visual Studio or configure it using CMake. Start the backend before using API-dependent features.
-
-The API base URL is configured in `lib/config/api_config.dart`. For an Android emulator, the host computer is normally reachable through `10.0.2.2`. For a physical device, configure the computer's LAN IP address.
-
-## Data and privacy
-Runtime accounts are stored locally by the backend. No user accounts, password hashes, local SDK paths, signing keys, or credentials are included in this repository. Runtime user data should not be committed.
-
-This repository represents the project in its current development state; some screens or integrations may still use demo or in-memory data.
+All displayed records are demo data. Authentication, bookings, payments and the C++ REST API are not connected yet.

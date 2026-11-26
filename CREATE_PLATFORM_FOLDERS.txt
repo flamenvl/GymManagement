@@ -1,0 +1,1 @@
+This package contains Flutter/Dart source. After installing Flutter, run `flutter create .` in this directory to generate Android/iOS platform runner folders. Then run `flutter pub get` and `flutter run`. Android requires Android Studio/Android SDK. iOS requires macOS and Xcode.
