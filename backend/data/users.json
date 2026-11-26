@@ -1,0 +1,18 @@
+[
+    {
+        "email": "test@example.com",
+        "fullName": "Test User",
+        "id": "c0b9f4db39ec486b",
+        "passwordHash": "pbkdf2-sha256$200000$0fde982a3ece66bdce24f330a603f9ab$498c0003fc5700f295c8cfd07c325e868bfce2cf50114b5914bb7824d63c492f",
+        "phoneNumber": "+37120000000",
+        "role": "member"
+    },
+    {
+        "email": "aleksej@gmail.com",
+        "fullName": "Aleksej",
+        "id": "7d20b7b7ff65e91a",
+        "passwordHash": "pbkdf2-sha256$200000$7e3298a1cb346f6a10fbd2aeb5733786$2f46b266215ec1f8afe302b1d030fa755c16b6033771fccee4263dce55b4b703",
+        "phoneNumber": "232323232",
+        "role": "member"
+    }
+]
